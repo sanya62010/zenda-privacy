@@ -1,39 +1,56 @@
-Политика конфиденциальности Zenda
-Дата обновления: 6 декабря 2026 года
-Разработчик: idtm
-Контактная почта: idtm62010@gmail.com
-Данные приложения
-Zenda предназначена для хранения заметок, задач, целей и их организации с помощью карточек и папок.
+# Zenda Privacy Policy
 
-Регистрация и вход в аккаунт Zenda не требуются. Приложение не запрашивает имя, номер телефона или адрес электронной почты.
+Last updated: December 6, 2026  
+Developer: idtm  
+Contact email: idtm62010@gmail.com
 
-Заметки, задачи, карточки, папки и настройки хранятся в локальном хранилище приложения. Разработчик не получает это содержимое. Собственная серверная синхронизация в текущей версии отсутствует.
-Аналитика, реклама и диагностика
-Текущая версия Zenda не содержит рекламы, не использует встроенную веб-аналитику, рекламный идентификатор или собственную службу отправки отчётов о сбоях.
+## App Data
 
-Если пользователь разрешил отправку системной диагностики, Google Play может получать технические отчёты о сбоях и зависаниях. Такая обработка осуществляется средствами Google и регулируется применимыми настройками устройства и Политикой конфиденциальности Google.
-Резервное копирование и перенос
-Если на устройстве включено резервное копирование Android, система может сохранить копию данных Zenda в Google-аккаунте пользователя для последующего восстановления.
+Zenda is designed to store notes, tasks and goals and organize them using cards and folders.
 
-Android также может переносить данные приложения на другое устройство пользователя. Доступность этих функций и порядок их работы зависят от устройства, системных настроек и используемого сервиса резервного копирования.
+No registration or Zenda account sign-in is required. The app does not ask for your name, phone number or email address.
 
-Разработчик Zenda не получает доступ к этим резервным копиям.
-Уведомления и системные компоненты
-Zenda запрашивает разрешение на уведомления для отображения напоминаний. Напоминания создаются на устройстве средствами Android. Разрешение можно изменить в системных настройках приложения.
+Notes, tasks, cards, folders and settings are stored locally on your device. The developer does not receive this content. The current version does not include developer-operated server synchronization.
 
-Для отображения эмодзи приложение может запросить совместимый шрифт у системного поставщика. Обработка такого запроса определяется используемым системным компонентом и его поставщиком.
-Хранение и удаление
-Локальные данные сохраняются до удаления пользователем или очистки данных приложения.
+## Analytics, Advertising and Diagnostics
 
-Очистить локальное хранилище можно в настройках Android: «Приложения → Zenda → Хранилище → Очистить данные». Названия пунктов могут различаться в зависимости от устройства.
+The current version of Zenda contains no advertising and does not use embedded web analytics, the advertising identifier or its own crash-reporting service.
 
-Очистка локальных данных не гарантирует удаления ранее созданных системных резервных копий. Управление такими копиями осуществляется средствами соответствующей системы или сервиса резервного копирования.
-Обращения в поддержку
-При обращении на idtm62010@gmail.com разработчик получает адрес отправителя, содержание письма и приложенные материалы. Они используются для ответа и решения вопроса и хранятся столько, сколько необходимо для обработки обращения.
+If you have enabled system diagnostic reporting, Google Play may receive technical reports about crashes and instances when the app becomes unresponsive. This processing is performed through Google services and is governed by the applicable device settings and the [Google Privacy Policy](https://policies.google.com/privacy).
 
-Не отправляйте сведения, которые не нужны для решения вашего вопроса.
-Изменения политики
-При изменении функций приложения или способов обработки данных политика обновляется. Актуальная редакция размещается на этой странице с указанием даты обновления.
-Контакты
-Разработчик: idtm
-По вопросам конфиденциальности: idtm62010@gmail.com
+## Backup and Data Transfer
+
+If Android backup is enabled on your device, the system may save a copy of Zenda's data to your Google Account for later restoration.
+
+Android may also transfer app data to another device belonging to you. The availability and operation of these features depend on your device, system settings and backup service.
+
+The developer of Zenda does not have access to these backups.
+
+## Notifications and System Components
+
+Zenda requests notification permission to display reminders. Reminders are scheduled locally on your device using Android system features. You can change notification permission in your device's app settings.
+
+To display emoji, the app may request a compatible font from a system font provider. The processing of this request is determined by the system component and its provider.
+
+## Data Retention and Deletion
+
+Local data remains on your device until you delete it or clear the app's data.
+
+You can clear the app's local storage through Android settings: Apps → Zenda → Storage → Clear data. The names of these settings may vary by device.
+
+Clearing local data does not guarantee deletion of previously created system backups. You can manage these backups through the relevant system or backup service.
+
+## Support Requests
+
+If you contact idtm62010@gmail.com, the developer receives your email address, the content of your message and any attachments. This information is used to respond to and resolve your request and is retained for as long as necessary to handle it.
+
+Please do not send information that is unnecessary to resolve your request.
+
+## Changes to This Policy
+
+This policy will be updated when the app's features or data processing practices change. The latest version will be published on this page with an updated revision date.
+
+## Contact
+
+Developer: idtm  
+For privacy questions: idtm62010@gmail.com
