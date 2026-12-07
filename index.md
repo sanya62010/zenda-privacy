@@ -1,8 +1,60 @@
-# Zenda Privacy Policy
+[Русский](#ru) · [English](#en)
 
-Last updated: December 6, 2026  
-Developer: idtm  
-Contact email: idtm62010@gmail.com
+<div lang="ru" markdown="1">
+
+# Политика конфиденциальности Zenda
+{: #ru}
+
+Последнее обновление — 7 декабря 2026 года.
+
+Разработчик — idtm.
+
+Почта для связи — [zendas.support@gmail.com](mailto:zendas.support@gmail.com).
+
+## Данные в приложении
+
+Zenda позволяет создавать и организовывать заметки, задачи, карточки и папки. Приложение работает без регистрации и не запрашивает имя, телефон или адрес электронной почты. Заметки, задачи, карточки, папки и настройки хранятся на устройстве для работы приложения. Разработчик не получает их содержимое. Синхронизации через сервер разработчика нет.
+
+## Аналитика, реклама и диагностика
+
+Zenda не показывает рекламу, не использует рекламный идентификатор, не содержит встроенной аналитики и не отправляет отчёты о сбоях разработчику через собственный сервис. В зависимости от настроек устройства Android и его системные сервисы могут обрабатывать технические сведения о сбоях и зависаниях. Для версии из Google Play диагностические сведения могут обрабатываться сервисами Google согласно настройкам устройства и [Политике конфиденциальности Google](https://policies.google.com/privacy?hl=ru).
+
+## Резервное копирование и перенос данных
+
+Если на устройстве включено системное резервное копирование, Android может сохранить копию данных Zenda для последующего восстановления, в том числе в аккаунте Google, если используется этот сервис. Android также может перенести данные на другое устройство при его настройке. Это зависит от устройства, его настроек и службы резервного копирования. У разработчика Zenda нет доступа к этим копиям.
+
+## Уведомления и системные компоненты
+
+Разрешение на уведомления используется для показа напоминаний. Напоминания планируются на устройстве средствами Android. Уведомления можно отключить в системных настройках Zenda. Для отображения эмодзи приложение может запросить совместимый шрифт у системного поставщика шрифтов.
+
+## Срок хранения и удаление данных
+
+Локальные данные остаются на устройстве, пока вы их не удалите. Чтобы очистить все данные Zenda на устройстве, откройте настройки Android и выберите «Приложения → Zenda → Хранилище → Очистить данные». Названия пунктов могут различаться.
+
+Ранее созданные системные копии управляются отдельно через настройки устройства или соответствующую службу резервного копирования.
+
+## Обращения в поддержку
+
+Если вы сами отправляете письмо на [zendas.support@gmail.com](mailto:zendas.support@gmail.com), разработчик получает ваш адрес электронной почты, текст сообщения и вложения, которые вы решили приложить. Эти данные используются для рассмотрения обращения и ответа на него и хранятся столько, сколько необходимо для этой цели. Для вопросов о данных из обращения и запросов на их удаление напишите на тот же адрес.
+
+## Изменения политики
+
+Актуальная редакция политики и дата её обновления публикуются на этой странице.
+
+</div>
+
+---
+
+<div lang="en" markdown="1">
+
+# Zenda Privacy Policy
+{: #en}
+
+Last updated: December 7, 2026
+
+Developer: idtm
+
+Contact email: zendas.support@gmail.com
 
 ## App Data
 
@@ -42,7 +94,7 @@ Clearing local data does not guarantee deletion of previously created system bac
 
 ## Support Requests
 
-If you contact idtm62010@gmail.com, the developer receives your email address, the content of your message and any attachments. This information is used to respond to and resolve your request and is retained for as long as necessary to handle it.
+If you contact zendas.support@gmail.com, the developer receives your email address, the content of your message and any attachments. This information is used to respond to and resolve your request and is retained for as long as necessary to handle it.
 
 Please do not send information that is unnecessary to resolve your request.
 
@@ -52,5 +104,8 @@ This policy will be updated when the app's features or data processing practices
 
 ## Contact
 
-Developer: idtm  
-For privacy questions: idtm62010@gmail.com
+Developer: idtm
+
+For privacy questions: zendas.support@gmail.com
+
+</div>
